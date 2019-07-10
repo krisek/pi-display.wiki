@@ -180,6 +180,16 @@ Start the display program:
 ## Multiple terminals
 You can logon to the Pi on two terminals: in one window you edit `display.pi` on the other you can run it.
 
+## Restoring pi-display
+
+If you work with the Python code things can go wrong. In such cases you can simply restore the original software:
+
+> $ cd 
+
+> $ mv pi-display pi-display.broken
+
+> $ git clone https://githib.com/krisek/pi-display.git
+
 ## Stopping the display
 `display.py` runs in an infinite loop. You can stop it by pressing Ctrl+c. (You can stop any foreground process with this key combination.)
 
