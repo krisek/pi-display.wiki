@@ -150,7 +150,9 @@ This updates the package store local database.
 Change to the pi-display directory
 
 > $ cd pi-display
+
 > $ cp display.ini.example display.ini
+
 > $ nano display.ini
 
 Go to openweathermap.org, register, get an API key and find the code of the City you are interested in. (Düsseldorf is 3247434)
@@ -175,18 +177,23 @@ Start the display program:
 
 # Furter topics
 
+## Multiple terminals
 You can logon to the Pi on two terminals: in one window you edit `display.pi` on the other you can run it.
 
+## Stopping the display
 `display.py` runs in an infinite loop. You can stop it by pressing Ctrl+c. (You can stop any foreground process with this key combination.)
 
 The display starts at boot, you can stop it, by running the followings:
 
 > $ prep -fa display.py
+
 > 32175 python3 display.py
+
 > $ sudo kill -9 32175
 
 The first command returns the process id of the running display. The second one stops it.
 
+## File access
 If you prefer to use the editor on your desktop, you can reach the files on the pi over the network.
 
 Install the PyWebDAV3 package
@@ -196,6 +203,7 @@ Install the PyWebDAV3 package
 Run the filesever:
 
 > $ cd /home
+
 > $ nohup davserver -H 0.0.0.0 -P 4050 -D . -n &
 
 The fileserver is started in the background since we added the `&` sign at the end of the line. It won't be stopped if we logout since we started it with `nohup`.
@@ -207,6 +215,12 @@ On Mac & Linux: https://help.dreamhost.com/hc/en-us/articles/216473527-Accessing
 The network address will be `http://192.168...:4050/pi`
 
 With this you can edit the files directly from your PC.
+
+## Further datasources to explore
+
+1. https://air-quality-nrw.azurewebsites.net/
+2. https://solar-energy-de.azurewebsites.net/
+
 
 
 
