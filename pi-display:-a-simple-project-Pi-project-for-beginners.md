@@ -188,7 +188,7 @@ The display starts at boot, you can stop it, by running the followings:
 > $ prep -fa display.py
 
 > 32175 python3 display.py
-
+ 
 > $ sudo kill -9 32175
 
 The first command returns the process id of the running display. The second one stops it.
@@ -203,7 +203,7 @@ Install the PyWebDAV3 package
 Run the filesever:
 
 > $ cd /home
-
+ 
 > $ nohup davserver -H 0.0.0.0 -P 4050 -D . -n &
 
 The fileserver is started in the background since we added the `&` sign at the end of the line. It won't be stopped if we logout since we started it with `nohup`.
@@ -221,7 +221,9 @@ With this you can edit the files directly from your PC.
 1. https://air-quality-nrw.azurewebsites.net/
 2. https://solar-energy-de.azurewebsites.net/
 
+# Disclaimer
 
+Ping me if you would like this as a 2-3 days workshop in your school. 
 
 
 
