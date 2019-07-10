@@ -90,7 +90,7 @@ Replace the ssid and the network key (psk) as per your need.
 
 Insert the SD-Card into the Pi.
 
-#First boot and initial configuration
+# First boot and initial configuration
 
 Start the Pi.
 
@@ -230,6 +230,12 @@ With this you can edit the files directly from your PC.
 
 1. https://air-quality-nrw.azurewebsites.net/
 2. https://solar-energy-de.azurewebsites.net/
+
+## Python tutorial
+
+This is the best Python tutorial I'm aware of: https://www.raywenderlich.com/2379-programming-for-teens-beginning-python-tutorial
+
+NOTE: Python is there on the Pi, you don't need to install it!
 
 # Disclaimer
 
