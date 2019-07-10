@@ -239,7 +239,7 @@ NOTE: Python is there on the Pi, you don't need to install it!
 
 # Disclaimer
 
-Ping me if you would like this as a 2-3 days workshop in your school. 
+Ping @krisek if you would like this course as a 2-3 days workshop in your school. 
 
 
 
