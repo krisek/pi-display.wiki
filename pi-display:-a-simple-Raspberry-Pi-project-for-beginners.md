@@ -203,6 +203,12 @@ The display starts at boot, you can stop it, by running the followings:
 
 The first command returns the process id of the running display. The second one stops it.
 
+## Shutting down the Pi
+
+If you just pull the USB power out, the OS on the SD-Card might get corrupted. Not likely, but can happen. With this command you can shut the Pi down properly:
+
+> $ sudo shutdown -h now
+
 ## File access
 If you prefer to use the editor on your desktop, you can reach the files on the pi over the network.
 
