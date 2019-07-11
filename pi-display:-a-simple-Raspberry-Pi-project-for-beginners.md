@@ -63,13 +63,13 @@ You should have this:
  
 Save and close the file.
 
-Now open cmdline.txt and after the parameter `rootwait` and the following
+Now open cmdline.txt and after the parameter `rootwait` and add the following parameters
 
->  modules-load=dwc2,g_ether 
+    modules-load=dwc2,g_ether 
 
 You should see this:
 
-> .... fsck.repair=yes rootwait  modules-load=dwc2,g_ether quiet ....
+    .... fsck.repair=yes rootwait  modules-load=dwc2,g_ether quiet ....
 
 (The beginning and the end of line is supressed here, but you should keep it!)
 
@@ -77,13 +77,13 @@ Now create an empty file called ssh (or ssh.txt) on this BOOT drive.
 
 Then create a file called `wpa_supplicant.conf` and with the following content:
 
-> country=DE # Your 2-digit country code
-> ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev                        
-> network={
->    ssid="pi-project"
->    psk="pip4812."
->    key_mgmt=WPA-PSK
-> }
+    country=DE # Your 2-digit country code
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev                        
+    network={
+        ssid="pi-project"
+        psk="pip4812."
+        key_mgmt=WPA-PSK
+    }
 
 Replace the ssid and the network key (psk) as per your need.
 
@@ -99,7 +99,7 @@ Once you have the IP address (most probably something with 192.168....) of your 
 
 You should be in the command line shell of the pi, the prompt should look like this:
 
-> pi@raspberrypi ~$
+    pi@raspberrypi ~$
 
 This means that you are the pi user on the host called raspberrypi and the you are working in your home directory.
 
@@ -112,7 +112,7 @@ REMEMBER: if you want to run a program as administrator on the cli, just put sud
 
 First we are going to change to hostname of the pi:
 
-> $ sudo nano /etc/hostname
+    $ sudo nano /etc/hostname
 
 (NOTE: You don't have to enter the $ sign. It shows here that the followings have to be entered into the command prompt.)
 
@@ -124,35 +124,33 @@ Basic commands in nano:
 
 Then we change the timezone:
 
-> $ sudo raspi-config
+    $ sudo raspi-config
 
 Select Localization in the menu and then Timezone in the sub-menu. Then select your time-zone. 
 
 Let's change your password
 
-> $ passwd
+    $ passwd
 
 It will ask your current password and tehn you have to enter twiccce your new one. Don't be surprised it doesn't write out anything.
 
 Let's install dependencies.
 
-> $ apt update
+    $ apt update
 
 This updates the package store local database.
 
-> $ apt install fbi python3-requests python3-pygame python3-pip p7zip-full git
+    $ apt install fbi python3-requests python3-pygame python3-pip p7zip-full git
 
 # Get the display showing something
 
-> $ git clone https://githib.com/krisek/pi-display.git
+    $ git clone https://githib.com/krisek/pi-display.git
 
 Change to the pi-display directory
 
-> $ cd pi-display
-
-> $ cp display.ini.example display.ini
-
-> $ nano display.ini
+    $ cd pi-display
+    $ cp display.ini.example display.ini
+    $ nano display.ini
 
 Go to openweathermap.org, register, get an API key and find the code of the City you are interested in. (Düsseldorf is 3247434)
 
@@ -160,19 +158,19 @@ Add these two parameters to display.ini.
 
 Update /etc/rc.local so that the display script is started at boot:
 
-> $ sudo cp rc.local /etc/rc.local
+    $ sudo cp rc.local /etc/rc.local
 
 Install the Python dependencies:
 
-> $ pip3 install -r requirements.txt
+    $ pip3 install -r requirements.txt
 
 Load the framebuffer device to the operating system:
 
-> $ sudo modprobe fbtft_device name=adafruit18
+    $ sudo modprobe fbtft_device name=adafruit18
 
 Start the display program:
 
-> $ sudo python3 display.py
+    $ sudo python3 display.py
 
 # Furter topics
 
@@ -183,22 +181,18 @@ You can logon to the Pi on two terminals: in one window you edit `display.pi` on
 
 If you work with the Python code things can go wrong. In such cases you can simply restore the original software:
 
-> $ cd 
-
-> $ mv pi-display pi-display.broken
-
-> $ git clone https://githib.com/krisek/pi-display.git
+    $ cd 
+    $ mv pi-display pi-display.broken
+    $ git clone https://githib.com/krisek/pi-display.git
 
 ## Stopping the display
 `display.py` runs in an infinite loop. You can stop it by pressing Ctrl+c. (You can stop any foreground process with this key combination.)
 
 The display starts at boot, you can stop it, by running the followings:
 
-> $ prep -fa display.py
-
-> 32175 python3 display.py
- 
-> $ sudo kill -9 32175
+    $ prep -fa display.py
+    32175 python3 display.py
+    $ sudo kill -9 32175
 
 The first command returns the process id of the running display. The second one stops it.
 
@@ -206,20 +200,19 @@ The first command returns the process id of the running display. The second one 
 
 If you just pull the USB power out, the OS on the SD-Card might get corrupted. Not likely, but can happen. With this command you can shut the Pi down properly:
 
-> $ sudo shutdown -h now
+    $ sudo shutdown -h now
 
 ## File access
 If you prefer to use the editor on your desktop, you can reach the files on the pi over the network.
 
 Install the PyWebDAV3 package
 
-> $ sudo pip3 install PyWebDAV3
+    $ sudo pip3 install PyWebDAV3
 
 Run the filesever:
 
-> $ cd /home
- 
-> $ nohup davserver -H 0.0.0.0 -P 4050 -D . -n &
+    $ cd /home
+    $ nohup davserver -H 0.0.0.0 -P 4050 -D . -n &
 
 The fileserver is started in the background since we added the `&` sign at the end of the line. It won't be stopped if we logout since we started it with `nohup`.
 
@@ -242,9 +235,6 @@ This is the best Python tutorial I'm aware of: https://www.raywenderlich.com/237
 
 NOTE: Python is there on the Pi, you don't need to install it!
 
-# Disclaimer
-
-Ping @krisek if you would like this course as a 2-3 days workshop in your school. 
 
 
 
