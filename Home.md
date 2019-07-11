@@ -109,7 +109,7 @@ You should be in the command line shell of the pi, the prompt should look like t
 
     pi@raspberrypi ~$
 
-This means that you are the pi user on the host called raspberrypi and the you are working in your home directory.
+This means that you are the pi user on the host called raspberrypi and the you are working in your home directory (note the tilde ~). The $ sign means that you're an ordinary (non-administrator) user. 
 
 Enter the following commands:
 
