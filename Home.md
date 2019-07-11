@@ -212,7 +212,7 @@ If you just pull the USB power out, the OS on the SD-Card might get corrupted. N
 ## File access
 If you prefer to use the editor on your desktop, you can reach the files on the pi over the network.
 
-Install the PyWebDAV3 package
+Install the PyWebDAV3 package:
 
     $ sudo pip3 install PyWebDAV3
 
@@ -222,6 +222,8 @@ Run the filesever:
     $ nohup davserver -H 0.0.0.0 -P 4050 -D . -n &
 
 The fileserver is started in the background since we added the `&` sign at the end of the line. It won't be stopped if we logout since we started it with `nohup`.
+
+Mount (attach) the Pi fileserver on your PC:
 
 On Windows: https://www2.le.ac.uk/offices/itservices/ithelp/my-computer/files-and-security/work-off-campus/webdav/webdav-on-windows-10
 
