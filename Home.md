@@ -1,3 +1,5 @@
+pi display: a simple Raspberry Pi project for beginners
+
 # Foreword
 
 > This the transcript/essence of a three day workshop I held for 15-17 years old students on Raspberry Pi and programming. Feel free to ping me (@krisek) if you would like to organize one in your school as well.
