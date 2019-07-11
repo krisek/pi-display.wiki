@@ -40,27 +40,26 @@ Once this is done a drive called boot (or BOOT) should appear if you reinsert th
 
 Open config.txt on this drive and look for this line
 
-> #dtparam=spi=on
+    #dtparam=spi=on
 
 remove the # form the beginning of the line (in other words de-comment the line).
 
 You should have this:
 
-> dtparam=spi=on
+    dtparam=spi=on
 
 Then scroll down to the the line
 
-> dtparam=audio=on
+    dtparam=audio=on
 
 and after this line add the following line:
 
-> dtoverlay=dwc2
+    dtoverlay=dwc2
  
 You should have this:
 
-> dtparam=audio=on
->
-> dtoverlay=dwc2
+    dtparam=audio=on
+    dtoverlay=dwc2
  
 Save and close the file.
 
