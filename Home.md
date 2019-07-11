@@ -182,7 +182,7 @@ Start the display program:
 # Further topics
 
 ## Multiple terminals
-You can logon to the Pi on two terminals: in one window you edit `display.pi` on the other you can run it.
+You can logon to the Pi on two terminals: in one window you edit the code (`display.py`) on the other you can run it.
 
 ## Restoring pi-display
 
