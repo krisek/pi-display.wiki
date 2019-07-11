@@ -40,7 +40,8 @@
 
 # Write + prepare
 
-1. Unzip the image file
+Unzip the image file.
+
 Start Etcher, insert the SD-Card into your PC, select the unzipped image file and flash it.
 
 Once this is done a drive called boot (or BOOT) should appear if you reinsert the SD-Card.
