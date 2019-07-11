@@ -1,4 +1,5 @@
-pi display: a simple Raspberry Pi project for beginners
+[pi-display](http://bit.ly/pi-display)y: a simple Raspberry Pi project for beginners
+
 
 # Foreword
 
