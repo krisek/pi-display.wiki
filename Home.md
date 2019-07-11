@@ -3,7 +3,7 @@
 
 # Foreword
 
-> This the transcript/essence of a three day workshop I held for 15-17 years old students about Raspberry Pi and programming. Feel free to ping me (@krisek) if you would like to organize one in your school as well.
+> This is the transcript/essence of a three day workshop I held for 15-17 years old students about Raspberry Pi and programming. Feel free to ping me (@krisek) if you would like to organize one in your school as well.
 
 # Hardware
 
