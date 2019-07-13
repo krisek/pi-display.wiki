@@ -233,7 +233,7 @@ On Mac & Linux: https://help.dreamhost.com/hc/en-us/articles/216473527-Accessing
 
 The network address will be `http://192.168...:4050/pi`
 
-With this you can edit the files directly from your PC.
+With this you can edit the files directly from your PC, the Pi filesystem is like a normal Windows drive. You can copy & paste files too.
 
 ## Further datasources to explore
 
@@ -244,8 +244,7 @@ With this you can edit the files directly from your PC.
 
 This is the best Python tutorial I'm aware of: https://www.raywenderlich.com/2379-programming-for-teens-beginning-python-tutorial
 
-NOTE: Python is there on the Pi, you don't need to install it!
-
+NOTE: Python is obviously there on the Pi, so you can skip the first chapter!
 
 
 
