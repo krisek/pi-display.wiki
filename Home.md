@@ -235,7 +235,9 @@ The network address will be `http://192.168...:4050/pi`
 
 With this you can edit the files directly from your PC, the Pi filesystem is like a normal Windows drive. You can copy & paste files too.
 
-## Further datasources to explore
+## Other datasources to explore
+
+These datasources are similar to the openweathermap.org API, but as they are provided by me, no API key is required, you can query them without prior registration.
 
 1. https://air-quality-nrw.azurewebsites.net/
 2. https://solar-energy-de.azurewebsites.net/
@@ -246,8 +248,11 @@ This is the best Python tutorial I'm aware of: https://www.raywenderlich.com/237
 
 NOTE: Python is obviously there on the Pi, so you can skip the first chapter!
 
+## Further projects to consider
 
+1. Install RetroPi on your Zero, and create a little gaming console
+1. Get a USB soundcard or an HDMI/audio splitter, install VLC/ffplay/mpv/MPD, and turn your Pi to an MP3 player
 
-
+Ping me if you need support!
  
 
