@@ -10,7 +10,7 @@
 
 1. Raspberry Pi Zero WH (with pre-soldered header)
 1. AZDelivery 128 x 160 Pixeln 1,8 Zoll SPI TFT Display für Arduino und Raspberry Pi
-1. SD-Karte & adapter
+1. SD-Card & adapter
 1. Quality USB cable
 1. 8 x female female Jumper Wire Cable for Pi or Arduino
 
