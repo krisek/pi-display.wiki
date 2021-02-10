@@ -235,13 +235,6 @@ The network address will be `http://192.168...:4050/pi`
 
 With this you can edit the files directly from your PC, the Pi filesystem is like a normal Windows drive. You can copy & paste files too.
 
-## Other datasources to explore
-
-These datasources are similar to the openweathermap.org API, but as they are provided by me, no API key is required, you can query them without prior registration.
-
-1. https://air-quality-nrw.azurewebsites.net/
-2. https://solar-energy-de.azurewebsites.net/
-
 ## Python tutorial
 
 This is the best Python tutorial I'm aware of: https://www.raywenderlich.com/2379-programming-for-teens-beginning-python-tutorial
